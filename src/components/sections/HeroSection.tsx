@@ -14,10 +14,9 @@ export function HeroSection() {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.2 }}
-                    className="text-[var(--muted)] mb-4 tracking-widest text-sm"
-                    style={{ color: "var(--muted-foreground, #a3a3a3)" }}
+                    className="text-[var(--accent)] mb-4 tracking-widest text-sm font-bold"
                 >
-          // PORTFOLIO
+                    {"// PORTFOLIO"}
                 </motion.p>
                 <motion.h1
                     initial={{ opacity: 0, scale: 0.9 }}
@@ -42,17 +41,17 @@ export function HeroSection() {
                     transition={{ delay: 0.8 }}
                     className="flex flex-wrap gap-4"
                 >
-                    <a href="mailto:christopherbuhendwa2000@gmail.com" className="px-6 py-3 bg-[var(--foreground)] text-[var(--background)] font-bold rounded-full hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <a href="mailto:christopherbuhendwa2000@gmail.com" className="px-6 py-3 bg-[var(--accent)] text-[var(--accent-foreground)] font-bold rounded-full hover:opacity-90 transition-opacity flex items-center gap-2">
                         <Mail size={18} /> Work with me
                     </a>
-                    <a href="https://github.com/karon16" target="_blank" rel="noopener noreferrer" className="p-3 border border-[var(--border)] border-2 rounded-full hover:bg-[var(--muted)] transition-colors text-[var(--foreground)]">
+                    <a href="https://github.com/karon16" target="_blank" rel="noopener noreferrer" className="p-3 border border-[var(--border)] border-2 rounded-full hover:border-[var(--accent)] hover:text-[var(--accent)] transition-colors text-[var(--foreground)]">
                         <Github size={24} />
                     </a>
-                    <Link href="/papers" className="px-6 py-3 border border-[var(--border)] border-2 text-[var(--foreground)] rounded-full hover:bg-[var(--muted)] transition-colors flex items-center gap-2">
+                    <Link href="/papers" className="px-6 py-3 border border-[var(--border)] border-2 text-[var(--foreground)] rounded-full hover:border-[var(--accent)] hover:text-[var(--accent)] transition-colors flex items-center gap-2">
                         <FileText size={18} /> Papers
                     </Link>
                     {/* read CV from public */}
-                    <a href="/Chris_Buhendwa_CV.pdf" target="_blank" rel="noopener noreferrer" className="px-6 py-3 border border-[var(--border)] border-2 text-[var(--foreground)] rounded-full hover:bg-[var(--muted)] transition-colors flex items-center gap-2">
+                    <a href="/Chris_Buhendwa_CV.pdf" target="_blank" rel="noopener noreferrer" className="px-6 py-3 border border-[var(--border)] border-2 text-[var(--foreground)] rounded-full hover:border-[var(--accent)] hover:text-[var(--accent)] transition-colors flex items-center gap-2">
                         <FileText size={18} /> CV
                     </a>
 

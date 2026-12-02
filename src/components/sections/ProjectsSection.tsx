@@ -62,7 +62,7 @@ export function ProjectsSection() {
 
     return (
         <div className="min-h-screen w-full p-8 md:p-24 bg-[var(--background)] flex flex-col justify-center relative">
-            <h2 className="text-4xl font-bold mb-12 text-[var(--foreground)] self-center"><span className="opacity-70">03.</span> Projects</h2>
+            <h2 className="text-4xl font-bold mb-12 text-[var(--foreground)] self-center"><span className="text-[var(--accent)]">03.</span> Projects</h2>
 
             {/* Embla Carousel Viewport */}
             <div className="overflow-hidden cursor-grab active:cursor-grabbing w-full" ref={emblaRef}>
@@ -74,15 +74,15 @@ export function ProjectsSection() {
                                 href={project.link}
                                 target={project.link !== "#" ? "_blank" : "_self"}
                                 rel="noopener noreferrer"
-                                className="block h-full bg-[var(--card-bg)] border border-[var(--border)] rounded-2xl overflow-hidden group transition-all hover:border-[var(--muted)]"
+                                className="block h-full bg-[var(--card-bg)] border border-[var(--border)] rounded-2xl overflow-hidden group transition-all hover:border-[var(--accent)]"
                             >
-                                <div className="h-48 bg-[var(--background)] relative border-b border-[var(--border)] flex items-center justify-center">
+                                <div className="h-48 bg-[var(--background)] relative border-b border-[var(--border)] flex items-center justify-center group-hover:text-[var(--accent)] transition-colors">
                                     {project.icon}
                                 </div>
                                 <div className="p-6">
-                                    <h3 className="text-xl font-bold mb-2 text-[var(--foreground)]">{project.title}</h3>
+                                    <h3 className="text-xl font-bold mb-2 text-[var(--foreground)] group-hover:text-[var(--accent)] transition-colors">{project.title}</h3>
                                     <p className="opacity-95 mb-6 text-sm line-clamp-2 text-[var(--foreground)]">{project.description}</p>
-                                    <div className="flex items-center gap-2 text-sm hover:opacity-100 opacity-95 text-[var(--foreground)] transition-colors">
+                                    <div className="flex items-center gap-2 text-sm text-[var(--foreground)] group-hover:text-[var(--accent)] transition-colors">
                                         {project.cta} <ArrowRight size={16} />
                                     </div>
                                 </div>
@@ -96,14 +96,14 @@ export function ProjectsSection() {
             <div className="hidden md:flex gap-4 mt-8 justify-end self-center">
                 <button
                     onClick={scrollPrev}
-                    className="p-3 rounded-full border border-[var(--border)] text-[var(--foreground)] hover:bg-[var(--muted)] transition-colors"
+                    className="p-3 rounded-full border border-[var(--border)] text-[var(--foreground)] hover:border-[var(--accent)] hover:text-[var(--accent)] transition-colors"
                     aria-label="Previous project"
                 >
                     <ChevronLeft size={24} />
                 </button>
                 <button
                     onClick={scrollNext}
-                    className="p-3 rounded-full border border-[var(--border)] text-[var(--foreground)] hover:bg-[var(--muted)] transition-colors"
+                    className="p-3 rounded-full border border-[var(--border)] text-[var(--foreground)] hover:border-[var(--accent)] hover:text-[var(--accent)] transition-colors"
                     aria-label="Next project"
                 >
                     <ChevronRight size={24} />

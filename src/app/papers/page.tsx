@@ -44,7 +44,7 @@ export default function PapersPage() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: index * 0.1, duration: 0.5 }}
-                        className="p-8 rounded-2xl border border-[var(--border)] bg-[var(--card-bg)] hover:border-[var(--muted)] transition-all group"
+                        className="p-8 rounded-2xl border border-[var(--border)] bg-[var(--card-bg)] hover:border-[var(--accent)] transition-all group"
                     >
                         <div className="flex flex-col md:flex-row gap-6 md:items-start justify-between">
                             <div className="flex-1">
@@ -53,7 +53,7 @@ export default function PapersPage() {
                                         {paper.conference}
                                     </span>
                                 </div>
-                                <h2 className="text-2xl font-bold mb-3 group-hover:text-green-500 transition-colors">{paper.title}</h2>
+                                <h2 className="text-2xl font-bold mb-3 group-hover:text-[var(--accent)] transition-colors">{paper.title}</h2>
                                 <p className="text-[var(--foreground)] opacity-70 leading-relaxed mb-6">
                                     {paper.description}
                                 </p>

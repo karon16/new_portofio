@@ -32,7 +32,7 @@ export default function PortfolioContainer() {
             {/* Progress Bar */}
             <div className="absolute top-0 left-0 w-full h-1 z-50 bg-neutral-800/20">
                 <motion.div
-                    className="h-full bg-[var(--foreground)]"
+                    className="h-full bg-[var(--accent)]"
                     initial={{ width: "0%" }}
                     animate={{ width: `${((activeSection + 1) / slides.length) * 100}%` }}
                     transition={{ duration: 0.5, ease: "easeInOut" }}
@@ -46,7 +46,7 @@ export default function PortfolioContainer() {
                         key={idx}
                         onClick={() => scrollToSection(idx)}
                         className={`w-3 h-3 rounded-full transition-all duration-300 ${activeSection === idx
-                            ? "bg-[var(--foreground)] scale-125"
+                            ? "bg-[var(--accent)] scale-125"
                             : "bg-[var(--foreground)] opacity-30 hover:opacity-60 hover:scale-110"
                             }`}
                         aria-label={`Go to section ${idx + 1}`}
