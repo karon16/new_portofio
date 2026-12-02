@@ -69,7 +69,7 @@ export function ProjectsSection() {
                 {/* Embla Container */}
                 <div className="flex touch-pan-y -ml-6">
                     {projects.map((project, idx) => (
-                        <div key={idx} className="flex-[0_0_85%] md:flex-[0_0_50%] min-w-0 pl-6">
+                        <div key={idx} className="flex-[0_0_85%] md:flex-[0_0_50%] lg:flex-[0_0_33.333333%] min-w-0 pl-6">
                             <a
                                 href={project.link}
                                 target={project.link !== "#" ? "_blank" : "_self"}
