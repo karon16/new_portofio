@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Github, Mail, FileText } from "lucide-react";
+import { Github, Mail, FileText, ChevronDown } from "lucide-react";
 import DataMorphosis from "@/components/DataMorphosis";
 import Link from "next/link";
 
@@ -49,8 +49,13 @@ export function HeroSection() {
                         <Github size={24} />
                     </a>
                     <Link href="/papers" className="px-6 py-3 border border-[var(--border)] border-2 text-[var(--foreground)] rounded-full hover:bg-[var(--muted)] transition-colors flex items-center gap-2">
-                        <FileText size={18} /> Recent Papers
+                        <FileText size={18} /> Papers
                     </Link>
+                    {/* read CV from public */}
+                    <a href="/Chris_Buhendwa_CV.pdf" target="_blank" rel="noopener noreferrer" className="px-6 py-3 border border-[var(--border)] border-2 text-[var(--foreground)] rounded-full hover:bg-[var(--muted)] transition-colors flex items-center gap-2">
+                        <FileText size={18} /> CV
+                    </a>
+
                 </motion.div>
             </div>
 

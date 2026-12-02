@@ -24,15 +24,15 @@ export function AboutSection() {
     ];
 
     const stats = [
-        { label: "Clients", value: "03" },
+        { label: "Internship", value: "02" },
         { label: "Papers", value: "01" },
-        { label: "Conferences", value: "00" },
-        // {label: ""}
+        { label: "Conferences", value: "01" },
+        { label: "Competition", value: "02" }
     ];
 
     return (
         <div className="min-h-screen w-full p-8 md:p-24 flex flex-col justify-center bg-[var(--background)]">
-            <h2 className="text-4xl font-bold mb-12 self-center text-[var(--foreground)]"><span className="opacity-70">02.</span> Fullstack & ML Engineer</h2>
+            <h2 className="text-4xl font-bold mb-12 self-center text-[var(--foreground)]"><span className="opacity-70">02.</span> Fullstack & AI Engineer</h2>
 
             <div className="grid grid-cols-1 md:grid-cols-4 gap-6 h-auto md:h-[60vh]">
 
